@@ -1,13 +1,11 @@
 # OneThemer
 
 This application has been designed to help customise existing One Commander themes visually - rather than modifying xaml in a text editor.\
-The focus is purely on color changes, so for other theme changes you'll still need to get your hands dirty :)
+The focus is purely on color changes, so for other theme changes you'll still need to directly edit the xaml
 
 
 ## Background ##
-One Commander is a fantastic file manager for Windows 10 and Windows 11.
-
-Please visit https://www.onecommander.com/ for more information.
+One Commander is a file manager for Windows - https://www.onecommander.com/ for more information.
 
 ## How to use OneThemer ## 
 Download and unzip OneThemer.zip from the Releases link
